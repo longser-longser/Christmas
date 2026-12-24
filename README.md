@@ -1,5 +1,8 @@
 # 🎄 圣诞老人追踪器 · Christmas Mini-Game Village
 
+> 🎮 **在线免费游玩（支持电脑 & 手机自动横屏）**：[https://longser-longser.github.io/Christmas/](https://longser-longser.github.io/Christmas/)
+> 📦 **《雪人大作战》局域网联机 `.exe` 主机 & 离线单文件下载**：前往 [Releases](https://github.com/longser-longser/Christmas/releases) 一键下载
+
 一套**纯前端、零外部音视频依赖**的圣诞主题 3D 互动小游戏村。集成了 **6 款高可玩性原创圣诞小游戏**、**3D 动态雪村背景**、**纯代码 Web Audio 合成音效与圣诞胜利祝福**，并同时支持：
 
 - 🖥️ **多页独立分包 Web 版**（Vite MPA 8 入口，各站独立加载、互不拖慢）

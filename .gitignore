@@ -1,0 +1,8 @@
+node_modules/
+santa-tracker/node_modules/
+santa-tracker/dist/
+santa-tracker/dist-lite/
+santa-tracker/lan-host/build/
+.DS_Store
+Thumbs.db
+*.log
